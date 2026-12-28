@@ -4,6 +4,10 @@ famille: savoir
 court: "Logiciel libre"
 phrase: "Des programmes utilisés partout, entretenus le soir par quelques personnes fatiguées."
 mots: "open source linux debian curl code bénévoles mainteneur épuisement libre"
+tenu: "Une poignée de mainteneurs"
+lieu: "Personne, ou tout le monde"
+fragile: "L’épuisement"
+solidite: correcte
 voisins: [stack-overflow, le-travail-invisible, ecrire-ses-regles]
 reperes:
   - { chiffre: "60 %", texte: "des mainteneurs interrogés se disent bénévoles non payés. Plus de 400 répondants, mi-2024, enquête d’une entreprise du secteur.", source: "Tidelift, 2024", url: "https://dev.to/cdgrams/60-of-maintainers-are-still-not-paid-for-their-work-35jo", confiance: probable }

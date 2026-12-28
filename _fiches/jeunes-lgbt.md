@@ -5,6 +5,10 @@ sensible: true
 court: "Jeunes LGBTQ+"
 phrase: "Trouver en ligne des mots, des modèles et des amis, parfois avant de pouvoir en parler chez soi."
 mots: "lgbt gay lesbienne trans bi queer adolescents coming out tumblr identité"
+tenu: "Les membres eux-mêmes"
+lieu: "Les grandes plateformes"
+fragile: "Un changement de règlement, le harcèlement"
+solidite: correcte
 voisins: [malades-chroniques, fanfiction, naitre-migrer-mourir]
 reperes:
   - { chiffre: "26 études", texte: "réunies dans une revue systématique sur les réseaux sociaux et le bien-être des jeunes LGBTQ+.", source: "JMIR, 2022", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9536523", confiance: etabli }

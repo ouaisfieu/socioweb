@@ -4,6 +4,10 @@ famille: savoir
 court: "Stack Overflow"
 phrase: "Quinze ans de questions et de réponses entre inconnus, puis le silence."
 mots: "développeurs code programmation questions réponses informatique grève stack exchange"
+tenu: "Des modérateurs bénévoles"
+lieu: "Une entreprise"
+fragile: "Les questions qui partent vers l’IA"
+solidite: solide
 voisins: [logiciel-libre, wikipedia-francophone, ia-au-milieu-de-nous]
 reperes:
   - { chiffre: "−25 %", texte: "d’activité dans les six mois suivant la sortie de ChatGPT, par rapport à des plateformes comparables.", source: "PNAS Nexus, 2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421660/", confiance: etabli }

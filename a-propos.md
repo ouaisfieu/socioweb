@@ -7,7 +7,7 @@ phrase: "Un site indépendant, sans publicité et sans but lucratif."
 
 L’humain numérique regarde internet par les gens qui l’habitent. Beaucoup de textes expliquent les plateformes, les lois et l’argent. Celui-ci part de l’autre bout : qui est là, ce qu’on y fait ensemble, et ce que cela change dans une vie.
 
-C’est une première version. Une deuxième série de pages parlera des systèmes, toujours vus depuis les gens : l’argent des créateurs, les lois européennes, la surveillance, l’écologie.
+Le site en est à sa deuxième version. Une autre série de pages parlera des systèmes, toujours vus depuis les gens : l’argent des créateurs, les lois européennes, la surveillance, l’écologie.
 
 ## Mentions
 

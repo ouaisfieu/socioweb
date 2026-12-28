@@ -4,6 +4,10 @@ famille: soin
 sensible: true
 phrase: "Diabète, cancer, douleurs : des inconnus se répondent parce qu’ils savent de quoi ils parlent."
 mots: "santé maladie patients forum diabète cancer soutien médecin"
+tenu: "Quelques membres très actifs"
+lieu: "Souvent une entreprise ou une association"
+fragile: "Le message qui reste sans réponse"
+solidite: solide
 voisins: [endeuilles, jeunes-lgbt, lire-en-silence]
 reperes:
   - { chiffre: "100 études", texte: "analysées dans la revue la plus récente, sur 24 maladies chroniques. Recherches arrêtées en septembre 2024.", source: "Mills et al., 2025", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11910600/", confiance: etabli }

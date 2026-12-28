@@ -1,0 +1,3 @@
+solide: { nom: "Solides", sens: "Plusieurs études ou sources d'origine" }
+correcte: { nom: "Correctes", sens: "Des sources fiables, mais peu nombreuses ou partielles" }
+fragile: { nom: "Fragiles", sens: "Une seule source, ou des sources indirectes" }

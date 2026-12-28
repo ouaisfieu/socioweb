@@ -28,5 +28,9 @@ layout: default
     </ul>
   </nav>
   {%- endif %}
+  {%- assign suite = site.comprendre | sort: "ordre" %}
+  {%- assign prochain = page.ordre | plus: 1 %}
+  {%- assign suivant = suite | where: "ordre", prochain | first | default: suite.first %}
+  <p class="suivant">Question suivante : <a href="{{ suivant.url | relative_url }}">{{ suivant.title }}</a></p>
   <p class="maj">Page vérifiée le 28 décembre 2026. <a href="https://github.com/ouaisfieu/socioweb/edit/main/{{ page.path }}">Proposer une correction</a></p>
 </article>

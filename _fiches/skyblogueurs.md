@@ -3,6 +3,10 @@ title: "Les skyblogueurs"
 famille: retrouver
 phrase: "Une génération francophone a appris à publier là, entre le journal intime et la place publique."
 mots: "skyblog skyrock blog adolescents années 2000 archive bnf"
+tenu: "Chacun chez soi"
+lieu: "Une radio privée"
+fragile: "La fermeture, survenue en 2023"
+solidite: solide
 voisins: [skyblog-s-est-eteint, naitre-migrer-mourir, familles-sur-facebook]
 reperes:
   - { chiffre: "33,6 millions", texte: "de blogs au sommet, en 2011.", source: "Next, 2023", url: "https://next.ink/911/les-skyblogs-ferment-leurs-portes/", confiance: probable }
@@ -15,6 +19,10 @@ Avant que tout le monde soit sur Facebook, beaucoup d’ados francophones avaien
 
 On tenait un journal, on publiait des photos, des vidéos, des galeries d’images. On passait chez les autres laisser un commentaire. La [BnF](https://www.bnf.fr/fr/les-skyblogs-au-service-de-la-science) y voit des formes de sociabilité nouvelles, entre la conversation et la publication.
 
+Line y montrait ses amis du collège, sur un blog nommé « Don’t be shy ». Des années plus tard, elle juge le résultat [« trop cliché, horrible »](https://www.europe1.fr/culture/les-skyblogs-veritable-monument-dinternet-tirent-leur-reverence-ce-lundi-4199465). Nathan, lui, parlait avec un ami d’un groupe de metal.
+
+Tout le monde n’était pas parti. En 2019, le magazine [Vice](https://www.vice.com/fr/article/centsmmyeit-kuvsg-nyeyt-yayetyeya-nstyaye-yaeyeay-scentia-ryaefeyae/) rencontrait des fidèles, comme une coiffeuse de 33 ans pour qui son blog comptait plus que Facebook.
+
 ## Ce que ça a coûté
 
 Publier à quatorze ans, c’est laisser des traces à quatorze ans. Archiver ces pages préserve une mémoire collective, et fige aussi des moments intimes que leurs auteurs n’auraient peut-être pas voulu garder. C’est pour cela que l’accès est limité.
@@ -25,4 +33,4 @@ L’archive de la BnF se consulte sur place, par des chercheurs accrédités. L�
 
 ## Ce qu’on ne sait pas
 
-Le nombre de blogs n’est pas un nombre de personnes. Rien n’empêchait d’en ouvrir plusieurs. Il nous manque surtout la parole d’anciens skyblogueurs.
+Le nombre de blogs n’est pas un nombre de personnes. Rien n’empêchait d’en ouvrir plusieurs. Les quelques voix citées ici ont été choisies par des journalistes.

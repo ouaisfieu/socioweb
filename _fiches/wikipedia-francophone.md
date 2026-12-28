@@ -4,6 +4,10 @@ famille: savoir
 court: "Wikipédiens"
 phrase: "Des millions de lecteurs, environ trente mille personnes actives, et des débats sans fin sur une virgule."
 mots: "wikipédia encyclopédie contributeurs administrateurs neutralité savoir libre femmes"
+tenu: "Des bénévoles, dont des administrateurs élus"
+lieu: "Une fondation sans but lucratif"
+fragile: "La lassitude, l’accueil des débutants, l’IA"
+solidite: solide
 voisins: [petites-langues, stack-overflow, ecrire-ses-regles, ia-au-milieu-de-nous]
 reperes:
   - { chiffre: "2 796 673", texte: "articles en français au 28 décembre 2026, pour 32 731 utilisateurs actifs sur trente jours et 139 administrateurs.", source: "Wikipédia, statistiques", url: "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Statistiques", confiance: etabli }
@@ -20,6 +24,8 @@ On corrige une date, on ajoute une source, on discute. Chaque article a sa page 
 ## Qui fait tourner le lieu
 
 Des bénévoles, à tous les étages. Les administrateurs sont élus par les autres contributeurs. Un comité d’arbitrage, élu lui aussi, tranche les conflits entre personnes. Il peut aller jusqu’à l’exclusion, mais il ne décide pas de ce qui est vrai.
+
+D’autres surveillent les modifications récentes et annulent les dégradations. On les appelle les patrouilleurs. Gilles Pesenti contribuait depuis une douzaine d’années quand il a [raconté ses nuits](https://www.wikimedia.fr/portrait-de-patrouilleur-gilles-pesenti/) à Wikimédia France, en 2018. Il vient de l’informatique, où l’on s’entraidait sur des forums. Les conflits d’ego, il a appris à les ignorer. Il n’était jamais allé à une rencontre entre wikipédiens.
 
 ## Ce que ça apporte, ce que ça coûte
 

@@ -13,6 +13,7 @@ Tous les textes sont en Markdown. Ouvrez le fichier sur GitHub, cliquez sur le c
 | `_comprendre/` | les pages thématiques |
 | `aide.md`, `en-ligne.md`, `methode.md`… | les autres pages |
 | `_data/familles.yml` | les familles de l'atlas |
+| `_data/voix.yml` | les paroles citées, reprises sur la page « Des voix » et en tête des fiches |
 | `_data/menu.yml` | le menu |
 
 ## Ajouter une fiche
@@ -22,6 +23,8 @@ Copiez une fiche existante, changez le nom du fichier (il devient l'adresse de l
 - `famille` : `soin`, `savoir`, `creer`, `jouer`, `retrouver`, `vivre`, `mobiliser` ou `sortir`
 - `sensible: true` affiche l'encart d'aide
 - `voisins` : les noms de fichiers des pages liées
+- `tenu`, `lieu`, `fragile` : une phrase courte chacun, pour l'encart « En bref » et le tableau comparatif
+- `solidite` : `solide`, `correcte` ou `fragile`, selon les sources
 - `reperes` : les chiffres, avec leur source et une confiance `etabli`, `probable` ou `conteste`
 
 ## Voir le site chez soi

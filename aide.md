@@ -44,7 +44,7 @@ resume: "Numéros d’écoute et d’aide en Belgique et en France : violences 
 
 <p class="numero"><a href="tel:0800005696">0 800 00 56 96</a></p>
 
-**Radicalisation.** Ce numéro est géré par un service de sécurité intérieure et reçoit des signalements. Sachez-le avant d’appeler. En semaine de 9 h à 17 h, d’après une page officielle de 2022.
+**Radicalisation.** Ce numéro est géré par un service de sécurité intérieure et reçoit des signalements. Sachez-le avant d’appeler. Du lundi au vendredi, de 9 h à 18 h, d’après [la page officielle](https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/radicalisation) mise à jour en novembre 2026.
 
 ## Si quelqu’un vous fait chanter avec une image
 

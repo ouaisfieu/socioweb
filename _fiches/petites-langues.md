@@ -4,6 +4,10 @@ famille: vivre
 court: "Petites langues"
 phrase: "Écrire une encyclopédie dans une langue que peu de gens lisent, pour qu’elle serve encore."
 mots: "wallon breton wolof lingala langue régionale wikipédia"
+tenu: "Quelques dizaines de personnes, parfois moins de dix"
+lieu: "Une fondation sans but lucratif"
+fragile: "Le départ d’une seule personne"
+solidite: correcte
 voisins: [trente-deux-personnes, wikipedia-francophone, lwili]
 reperes:
   - { chiffre: "144", texte: "contributeurs actifs en breton, pour 92 236 articles, au 28 décembre 2026.", source: "Wikipédia en breton", url: "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia_en_breton", confiance: etabli }

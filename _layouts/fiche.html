@@ -11,9 +11,14 @@ layout: default
   {% if page.sensible %}{% include aide.html %}{% endif %}
   <div class="corps">
   <div class="texte">
+  {%- assign paroles = site.data.voix | where: "page", page.slug %}
+  {% for v in paroles %}{% include voix.html v=v %}{% endfor %}
   {{ content }}
   </div>
+  <div class="cote">
+  {% include bref.html %}
   {% if page.reperes %}{% include reperes.html liste=page.reperes %}{% endif %}
+  </div>
   </div>
   {%- if page.voisins %}
   <nav class="voisins" aria-label="Pages voisines">

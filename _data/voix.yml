@@ -1,0 +1,55 @@
+# Paroles déjà publiées ailleurs. "page" est le nom du fichier de la fiche liée.
+- qui: "Antoine"
+  contexte: "a perdu son père, lit des forums de deuil"
+  mots: "Dans le deuil, on est préparé à la tristesse, pas à la solitude."
+  page: endeuilles
+  source: "Slate"
+  url: "https://www.slate.fr/societe/lost-perdu-epoque/forum-deuil-internet-soutien"
+- qui: "Alexandre"
+  contexte: "25 ans, autiste, explique pourquoi il préfère l’écrit"
+  mots: "Je ne me sens pas oppressé par la soudaineté d’une conversation et l’exigence de retour."
+  page: autistes
+  source: "Slate"
+  url: "https://www.slate.fr/story/104315/internet-reseaux-sociaux-aide-autistes-asperger"
+- qui: "Thomas"
+  contexte: "sourd, Québec, interrogé en langue des signes"
+  mots: "Internet est vraiment une porte ouverte sur l’information."
+  page: sourds
+  source: "Clémence Schomberg, UQAM"
+  url: "https://archipel.uqam.ca/8489/1/M14195.pdf"
+- qui: "Gilles"
+  contexte: "surveille les modifications de Wikipédia"
+  mots: "Personnellement j’agis plutôt en solo, la nuit."
+  page: wikipedia-francophone
+  source: "Wikimédia France"
+  url: "https://www.wikimedia.fr/portrait-de-patrouilleur-gilles-pesenti/"
+- qui: "Utsuru"
+  contexte: "24 ans, modère des tchats sur Twitch"
+  mots: "Il peut arriver qu’on ne profite même plus du live à un moment et que la fatigue s’accumule."
+  page: moderateurs-de-tchat
+  source: "Konbini"
+  url: "https://www.konbini.com/techno/on-a-parle-avec-des-moderateurs-du-tchat-de-twitch-ces-heros-de-lombre/"
+- qui: "Nathan"
+  contexte: "tenait un Skyblog avec un ami"
+  mots: "Je ne sais pas s’il existe toujours, il faudrait que je vérifie."
+  page: skyblogueurs
+  source: "Europe 1"
+  url: "https://www.europe1.fr/culture/les-skyblogs-veritable-monument-dinternet-tirent-leur-reverence-ce-lundi-4199465"
+- qui: "Samirah Traoré"
+  contexte: "organise des tontines sur WhatsApp, Burkina Faso"
+  mots: "La tontine m’aide à écouler mes produits mais ça aide aussi les autres à obtenir des choses dont elles ont besoin."
+  page: tontines
+  source: "Lefaso.net"
+  url: "https://lefaso.net/Societe-Quand-la-tontine-s-organise-sur-les-reseaux-sociaux"
+- qui: "Mathieu"
+  contexte: "son père partage des théories du complot"
+  mots: "J’ai l’impression de l’avoir perdu."
+  page: proches-du-complotisme
+  source: "France 24"
+  url: "https://www.france24.com/fr/france/20211006-j-ai-l-impression-de-l-avoir-perdu-les-familles-d%C3%A9chir%C3%A9es-par-les-th%C3%A9ories-du-complot"
+- qui: "Samuel Buisseret"
+  contexte: "Belge, ancien complotiste"
+  mots: "Je dis toujours qu’on entre dans le complotisme par malchance et qu’on en sort par chance."
+  page: proches-du-complotisme
+  source: "Archimag"
+  url: "https://www.archimag.com/vie-numerique/2023/08/03/samuel-buisseret-dans-tete-complotiste-repenti"

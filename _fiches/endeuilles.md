@@ -4,6 +4,10 @@ famille: soin
 sensible: true
 phrase: "Parler d’un mort à des inconnus, quand l’entourage voudrait passer à autre chose."
 mots: "deuil mort décès forum numérique griefbot données posthume"
+tenu: "Des habitués, peu nombreux à écrire"
+lieu: "Des sites de forums"
+fragile: "Le temps qui passe, les faux doubles numériques"
+solidite: fragile
 voisins: [malades-chroniques, naitre-migrer-mourir, ia-au-milieu-de-nous]
 reperes:
   - { chiffre: "3 sur 4", texte: "adultes français rejettent l’idée de converser avec une IA imitant un proche mort. Sondage en ligne, 2 112 personnes, novembre 2024.", source: "CNIL", url: "https://www.cnil.fr/sites/default/files/2026-03/air2025.pdf", confiance: etabli }

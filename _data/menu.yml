@@ -1,4 +1,5 @@
 - { nom: "Récits", url: "/recits/" }
+- { nom: "Voix", url: "/voix/" }
 - { nom: "Atlas", url: "/atlas/" }
 - { nom: "Comprendre", url: "/comprendre/" }
 - { nom: "Qui est en ligne ?", url: "/en-ligne/" }

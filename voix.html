@@ -1,0 +1,20 @@
+---
+layout: default
+title: Des voix
+permalink: /voix/
+resume: "Des internautes racontent, avec leurs mots, ce qui les a amenés en ligne et ce qui les y retient."
+---
+<header class="fiche-tete">
+  <h1>Des voix</h1>
+  <p class="chapo">Des internautes disent, avec leurs mots, ce qui les a amenés là. Ces paroles viennent d’articles et d’études déjà publiés.</p>
+</header>
+<div class="mur">
+{%- for v in site.data.voix %}
+{%- assign f = site.fiches | where: "slug", v.page | first %}
+<div>{% include voix.html v=v %}<p class="vers"><a href="{{ f.url | relative_url }}">{{ f.title }}</a></p></div>
+{%- endfor %}
+</div>
+<section class="bloc">
+  <h2>Et vous ?</h2>
+  <p class="intro">Nous cherchons des récits de gens qui font vivre, ou ont quitté, une communauté en ligne. Vous pouvez <a href="https://github.com/ouaisfieu/socioweb/issues">laisser un message public</a>. N’y mettez rien d’intime, ni votre nom si vous préférez le garder pour vous.</p>
+</section>

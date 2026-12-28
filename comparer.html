@@ -1,0 +1,24 @@
+---
+layout: default
+title: Comparer les communautés
+permalink: /comparer/
+resume: "Qui fait tourner chaque lieu, à qui il appartient, ce qui le menace, et ce que valent nos sources."
+---
+<header class="fiche-tete">
+  <h1>Comparer</h1>
+  <p class="chapo">Dans la plupart des cas, ceux qui font vivre le lieu n’en sont pas propriétaires. Plusieurs des conflits racontés sur ce site partent de là. Ces résumés sont les nôtres, et les sources sont dans chaque fiche.</p>
+</header>
+<div class="defile" tabindex="0" role="region" aria-label="Tableau comparatif">
+<table class="compare">
+<thead><tr><th scope="col">Communauté</th><th scope="col">Qui fait tourner le lieu</th><th scope="col">À qui il appartient</th><th scope="col">Ce qui le menace</th><th scope="col">Nos sources</th></tr></thead>
+{%- for f in site.data.familles %}
+{%- assign liste = site.fiches | where: "famille", f.id %}
+<tbody>
+<tr class="groupe"><th colspan="5" scope="rowgroup">{{ f.nom }}</th></tr>
+{%- for p in liste %}
+<tr><th scope="row"><a href="{{ p.url | relative_url }}">{{ p.court | default: p.title }}</a></th><td>{{ p.tenu }}</td><td>{{ p.lieu }}</td><td>{{ p.fragile }}</td><td>{{ site.data.solidite[p.solidite].nom }}</td></tr>
+{%- endfor %}
+</tbody>
+{%- endfor %}
+</table>
+</div>

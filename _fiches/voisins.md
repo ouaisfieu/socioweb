@@ -4,6 +4,10 @@ famille: vivre
 court: "Voisins"
 phrase: "Un chat perdu, une échelle à prêter, un bruit bizarre : la rue continue sur le téléphone."
 mots: "quartier voisinage hoplr belgique entraide rue whatsapp"
+tenu: "Les habitants"
+lieu: "Une entreprise belge"
+fragile: "Le bavardage remplacé par des annonces"
+solidite: fragile
 voisins: [hebergement-citoyen, familles-sur-facebook, internet-rend-il-seul]
 reperes:
   - { chiffre: "3 055", texte: "membres interrogés dans 150 réseaux de quartier tirés au sort, sur la plateforme belge Hoplr. L’un des auteurs est lié à l’entreprise.", source: "Robaeyst et al., 2022", url: "https://www.cogitatiopress.com/mediaandcommunication/article/view/5129", confiance: probable }

@@ -4,6 +4,10 @@ famille: mobiliser
 court: "Gilets jaunes"
 phrase: "Des groupes Facebook de département, puis des ronds-points, puis des groupes à nouveau."
 mots: "facebook manifestation france 2018 rond-point ric colère mouvement social"
+tenu: "Des administrateurs de groupe"
+lieu: "Une entreprise américaine"
+fragile: "Les rivalités, l’essoufflement"
+solidite: solide
 voisins: [lwili, hebergement-citoyen, familles-sur-facebook]
 reperes:
   - { chiffre: "1 548", texte: "groupes Facebook d’au moins 100 membres recensés à la mi-décembre 2018.", source: "Institut des politiques publiques", url: "https://www.ipp.eu/wp-content/uploads/2019/04/n39-notesIPP-avril2019.pdf", confiance: etabli }

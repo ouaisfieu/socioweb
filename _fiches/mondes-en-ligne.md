@@ -4,6 +4,10 @@ famille: jouer
 court: "Guildes et serveurs"
 phrase: "On vient pour battre un dragon à quarante, on reste parce que quelqu’un demande comment ça va."
 mots: "mmo jeu vidéo world of warcraft minecraft guilde serveur amis"
+tenu: "Les chefs de guilde, les administrateurs de serveur"
+lieu: "Un éditeur de jeu, ou un particulier"
+fragile: "Le départ du noyau de fidèles"
+solidite: correcte
 voisins: [zevent, internet-rend-il-seul, ecrire-ses-regles]
 reperes:
   - { chiffre: "18 études", texte: "publiées entre 2012 et 2020 sur les jeux en ligne massifs et le bien-être. Dix portent sur World of Warcraft.", source: "Raith et al., 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8277937/", confiance: etabli }

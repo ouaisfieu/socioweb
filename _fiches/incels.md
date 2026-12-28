@@ -5,6 +5,10 @@ sensible: true
 court: "Incels"
 phrase: "Des hommes très seuls, une idéologie qui transforme la peine en haine des femmes, et des portes de sortie."
 mots: "célibataires involontaires masculinisme misogynie haine solitude manosphère"
+tenu: "Mal documenté"
+lieu: "Nous ne l’indiquons pas"
+fragile: "Le retour d’un lien avec l’extérieur"
+solidite: correcte
 voisins: [proches-du-complotisme, tomber-par-hasard, internet-rend-il-seul]
 reperes:
   - { chiffre: "561", texte: "personnes se disant incels interrogées au Royaume-Uni (199) et aux États-Unis (362). Volontaires rémunérés, réponses déclarées.", source: "Rapport publié par le gouvernement britannique", url: "https://gov.uk/government/publications/predicting-harm-among-incels-involuntary-celibates/predicting-harm-among-incels-involuntary-celibates-the-roles-of-mental-health-ideological-belief-and-social-networking-accessible", confiance: probable }

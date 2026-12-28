@@ -5,6 +5,10 @@ sensible: true
 court: "Sextorsion"
 phrase: "Une conversation, une photo, un chantage. Les victimes ne sont pas toujours celles que l’on croit."
 mots: "sextorsion grooming chantage photo intime mineurs harcèlement child focus 3018"
+tenu: "Des réseaux criminels, pour le chantage à l’argent"
+lieu: "Les messageries et les réseaux sociaux"
+fragile: "Le secret : en parler casse le chantage"
+solidite: solide
 voisins: [jeunes-lgbt, incels, proches-du-complotisme]
 reperes:
   - { chiffre: "837", texte: "nouveaux signalements de sextorsion, de partage d’images intimes et de sollicitation de mineurs en Belgique en 2025, contre 401 en 2023.", source: "Child Focus, rapport 2025", url: "https://childfocus.be/Portals/0/01_RA_2025_FR_DEF_WEB.pdf", confiance: etabli }

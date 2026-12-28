@@ -4,6 +4,10 @@ famille: retrouver
 court: "Universitaires en exil"
 phrase: "Ils ont voulu déménager ensemble. Un an plus tard, la plupart étaient ailleurs, ou revenus."
 mots: "twitter x mastodon bluesky chercheurs migration fédération serveurs instance"
+tenu: "Des bénévoles, serveur par serveur"
+lieu: "Personne en particulier"
+fragile: "Les amis restés ailleurs"
+solidite: solide
 voisins: [skyblogueurs, naitre-migrer-mourir, ecrire-ses-regles]
 reperes:
   - { chiffre: "7 505 à 2 398", texte: "universitaires actifs sur Mastodon, entre novembre 2022 et octobre 2023.", source: "The Failed Migration of Academic Twitter", url: "https://arxiv.org/html/2406.04005v3", confiance: etabli }

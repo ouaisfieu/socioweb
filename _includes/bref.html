@@ -1,0 +1,9 @@
+<section class="bref" aria-label="En bref">
+<dl>
+<div><dt>Qui fait tourner le lieu</dt><dd>{{ page.tenu }}</dd></div>
+<div><dt>À qui il appartient</dt><dd>{{ page.lieu }}</dd></div>
+<div><dt>Ce qui le menace</dt><dd>{{ page.fragile }}</dd></div>
+<div><dt>Ce que valent nos sources</dt><dd>{{ site.data.solidite[page.solidite].nom }}. {{ site.data.solidite[page.solidite].sens }}</dd></div>
+</dl>
+<p><a href="{{ '/comparer/' | relative_url }}">Comparer avec les autres communautés</a></p>
+</section>

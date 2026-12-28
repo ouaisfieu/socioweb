@@ -4,6 +4,10 @@ famille: jouer
 court: "ZEvent"
 phrase: "Un salon, seize streamers, puis dix ans de marathons caritatifs suivis en direct."
 mots: "twitch stream dons caritatif zerator montpellier streamers"
+tenu: "Des streamers et leur équipe"
+lieu: "Une plateforme américaine"
+fragile: "La fatigue des organisateurs"
+solidite: correcte
 voisins: [mondes-en-ligne, communaute-public-ou-foule, skyblogueurs]
 reperes:
   - { chiffre: "32 891 874 €", texte: "récoltés en 2026, pour la dixième et dernière édition.", source: "HelloAsso", url: "https://www.helloasso.com/blog/zevent-2026/", confiance: probable }

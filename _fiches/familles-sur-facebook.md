@@ -4,6 +4,10 @@ famille: vivre
 court: "Familles sur Facebook"
 phrase: "Ni élargir son réseau, ni se montrer : garder les siens ensemble."
 mots: "facebook famille classes populaires pasquier rural courriel mail citations"
+tenu: "La famille"
+lieu: "Une entreprise américaine"
+fragile: "Le courriel administratif qui se perd"
+solidite: solide
 voisins: [voisins, lire-en-silence, skyblogueurs]
 reperes:
   - { chiffre: "50 entretiens", texte: "avec des employés des services à la personne dans trois régions françaises, et 46 comptes Facebook étudiés. Enquête de 2014 à 2017.", source: "Pasquier, 2019", url: "https://www.annales.org/enjeux-numeriques/2019/en-2019-06/2019-06-6.pdf", confiance: etabli }
