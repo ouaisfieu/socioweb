@@ -1,0 +1,32 @@
+---
+layout: default
+---
+
+<article class="fiche">
+  <header class="fiche-tete">
+    <a class="fil" href="{{ '/comprendre/' | relative_url }}"><span>Comprendre</span></a>
+    <h1>{{ page.title }}</h1>
+    <p class="chapo">{{ page.phrase }}</p>
+  </header>
+  {% if page.sensible %}{% include aide.html %}{% endif %}
+  <div class="corps">
+  <div class="texte">
+  {{ content }}
+  </div>
+  {% if page.reperes %}{% include reperes.html liste=page.reperes %}{% endif %}
+  </div>
+  {%- if page.voisins %}
+  <nav class="voisins" aria-label="Pages voisines">
+    <h2>Pages voisines</h2>
+    <ul>
+    {%- assign tout = site.fiches | concat: site.recits | concat: site.comprendre -%}
+    {%- for v in page.voisins -%}
+      {%- for p in tout -%}{%- if p.url contains v and p.slug == v %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span>{{ p.phrase }}</span></li>
+      {%- endif -%}{%- endfor -%}
+    {%- endfor %}
+    </ul>
+  </nav>
+  {%- endif %}
+  <p class="maj">Page vérifiée le 28 décembre 2026. <a href="https://github.com/ouaisfieu/socioweb/edit/main/{{ page.path }}">Proposer une correction</a></p>
+</article>

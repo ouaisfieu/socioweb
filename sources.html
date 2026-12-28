@@ -1,0 +1,18 @@
+---
+layout: default
+title: Les chiffres et leurs sources
+permalink: /sources/
+resume: "Tous les chiffres repris dans les tableaux du site, avec leur source et leur niveau de confiance."
+classe: large
+---
+<header class="fiche-tete">
+  <h1>Les chiffres et leurs sources</h1>
+  <p class="chapo">Tous les repères chiffrés du site, page par page. Les liens cités dans les textes n’y figurent pas tous.</p>
+</header>
+{%- assign tout = site.fiches | concat: site.recits | concat: site.comprendre | concat: site.pages %}
+{%- for p in tout %}{% if p.reperes %}
+<section class="source-page">
+  <h2><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+  {% include reperes.html liste=p.reperes %}
+</section>
+{%- endif %}{% endfor %}

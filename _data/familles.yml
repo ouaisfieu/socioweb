@@ -1,0 +1,24 @@
+- id: soin
+  nom: "S’entraider et se soigner"
+  phrase: "Trouver quelqu’un qui vit la même chose."
+- id: savoir
+  nom: "Savoir et partager"
+  phrase: "Construire à plusieurs ce qu’aucun ne ferait seul."
+- id: creer
+  nom: "Créer et admirer"
+  phrase: "Écrire, dessiner, se costumer, pour des gens qui comprennent."
+- id: jouer
+  nom: "Jouer"
+  phrase: "Faire équipe avec des inconnus, puis les connaître."
+- id: retrouver
+  nom: "Se retrouver"
+  phrase: "Habiter un lieu, puis devoir le quitter."
+- id: vivre
+  nom: "Vivre ensemble"
+  phrase: "La famille, la rue, la langue."
+- id: mobiliser
+  nom: "Se mobiliser"
+  phrase: "Passer de l’écran au rond-point, à la place, à la porte d’entrée."
+- id: sortir
+  nom: "Se perdre, en sortir"
+  phrase: "Des trajectoires difficiles, et les gens qui tendent la main."

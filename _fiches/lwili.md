@@ -1,0 +1,26 @@
+---
+title: "Les voix de #Lwili"
+famille: mobiliser
+court: "#Lwili"
+phrase: "Un oiseau messager, un mot-clé, et un président qui tombe au Burkina Faso."
+mots: "burkina faso afrique twitter hashtag insurrection compaoré mooré coupure internet"
+voisins: [gilets-jaunes, petites-langues, hebergement-citoyen]
+reperes:
+  - { chiffre: "30 et 31 octobre", texte: "2014 : l’insurrection populaire suivie avec #Lwili, qui fait tomber Blaise Compaoré.", source: "Burkina24, 2014", url: "https://burkina24.com/2014/12/28/le-lwili-burkinabe-parmi-les-meilleurs-hashtags-qui-ont-marque-lannee-2014/", confiance: probable }
+  - { chiffre: "313", texte: "coupures d’internet au moins dans le monde en 2025, dans 52 pays, dont 30 dans 15 pays africains.", source: "Access Now, 2026", url: "https://www.accessnow.org/press-release/resilience-and-resistance-internet-shutdowns-in-africa-in-2025/", confiance: etabli }
+---
+En mooré, l’une des langues du Burkina Faso, le *lwili* est l’oiseau messager. Des internautes burkinabè en ont fait leur mot-clé. À la fin octobre 2014, quand la rue se soulève contre Blaise Compaoré, au pouvoir depuis vingt-sept ans, c’est avec #Lwili que [le monde entier suit les événements](https://burkina24.com/2014/12/28/le-lwili-burkinabe-parmi-les-meilleurs-hashtags-qui-ont-marque-lannee-2014/).
+
+## Ce qu’on y fait
+
+On raconte ce qui se passe, et des gens suivent depuis d’autres pays. La fin de l’année venue, Radio France Internationale classe #Lwili parmi les douze mots-clés marquants de 2014.
+
+Le choix du mot compte. Dans un espace dominé par l’anglais et le français, le groupe s’est donné un nom à lui.
+
+## Ce que ça coûte
+
+Quand un mouvement s’organise en ligne, le pouvoir peut couper la ligne. En 2025, l’organisation Access Now a recensé [au moins 30 coupures dans 15 pays africains](https://www.accessnow.org/press-release/resilience-and-resistance-internet-shutdowns-in-africa-in-2025/). Les manifestations et l’instabilité politique en étaient la première cause, devant les élections.
+
+## Ce qu’on ne sait pas
+
+Une insurrection ne se fait pas avec un mot-clé. Nous ignorons quelle part des manifestants utilisait Twitter, sans doute faible. Nous n’avons pas retrouvé non plus qui a lancé #Lwili. Cette fiche repose surtout sur un article de presse burkinabè. Des témoignages directs la rendraient bien meilleure.

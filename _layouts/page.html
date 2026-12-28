@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="fiche">
+  <header class="fiche-tete">
+    <h1>{{ page.title }}</h1>
+    {% if page.phrase %}<p class="chapo">{{ page.phrase }}</p>{% endif %}
+  </header>
+  <div class="corps">
+  <div class="texte">
+  {{ content }}
+  </div>
+  {% if page.reperes %}{% include reperes.html liste=page.reperes %}{% endif %}
+  </div>
+</article>

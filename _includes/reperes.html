@@ -1,0 +1,8 @@
+<section class="reperes">
+<h2>Repères chiffrés</h2>
+<ul>
+{%- for r in include.liste %}
+<li><strong>{{ r.chiffre }}</strong><p>{{ r.texte }}</p><p class="src"><a href="{{ r.url }}">{{ r.source }}</a> <span class="conf conf-{{ r.confiance }}">{{ site.data.confiance[r.confiance].nom }}</span></p></li>
+{%- endfor %}
+</ul>
+</section>

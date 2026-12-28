@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{%- assign desc = page.resume | default: page.phrase | default: site.description | strip_html | strip_newlines -%}
+{%- if page.url == "/" -%}{%- assign titre = site.title | append: " : un atlas des communautés d’internautes" -%}{%- else -%}{%- assign titre = page.title | append: " · " | append: site.title -%}{%- endif %}
+<title>{{ titre | escape }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:type" content="{% if page.layout == 'default' %}website{% else %}article{% endif %}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/partage.png' | absolute_url }}">
+<meta property="og:locale" content="fr_BE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/icone.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/bricolage.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body{% if page.classe %} class="{{ page.classe }}"{% endif %}>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+  <a class="marque" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav aria-label="Rubriques">
+    <ul>
+    {%- for l in site.data.menu %}
+      <li><a href="{{ l.url | relative_url }}"{% if page.url == l.url %} aria-current="page"{% elsif page.url contains l.url %} aria-current="true"{% endif %}{% if l.aide %} class="aide-lien"{% endif %}>{{ l.nom }}</a></li>
+    {%- endfor %}
+    </ul>
+  </nav>
+</header>
+<main id="contenu">
+{{ content }}
+</main>
+<footer class="pied">
+  <div>
+    <p><strong>{{ site.title }}</strong> est un site indépendant, sans publicité, sans cookie et sans mesure d’audience.</p>
+    <p>Les textes ont été écrits avec l’aide d’une IA à partir de sources citées. <a href="{{ '/methode/' | relative_url }}">Comment on travaille</a></p>
+  </div>
+  <ul>
+    <li><a href="{{ '/aide/' | relative_url }}">Trouver de l’aide</a></li>
+    <li><a href="{{ '/chronologie/' | relative_url }}">Chronologie</a></li>
+    <li><a href="{{ '/glossaire/' | relative_url }}">Glossaire</a></li>
+    <li><a href="{{ '/sources/' | relative_url }}">Sources</a></li>
+    <li><a href="{{ '/a-propos/' | relative_url }}">À propos et mentions</a></li>
+    <li><a href="https://github.com/ouaisfieu/socioweb/issues">Signaler une erreur</a></li>
+  </ul>
+</footer>
+</body>
+</html>

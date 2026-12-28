@@ -1,0 +1,28 @@
+---
+layout: default
+title: L’atlas des communautés
+permalink: /atlas/
+resume: "Toutes les fiches de l’atlas, rangées selon ce que les gens viennent chercher en ligne."
+classe: large
+---
+<header class="fiche-tete">
+  <h1>L’atlas</h1>
+  <p class="chapo">{{ site.fiches | size }} communautés, décrites avec les mêmes questions pour qu’on puisse les comparer.</p>
+</header>
+<form class="filtre" role="search" hidden>
+  <label for="q">Chercher une communauté, un lieu, un mot</label>
+  <input id="q" type="search" autocomplete="off" placeholder="wallon, forum, deuil…">
+  <p id="compte" role="status"></p>
+</form>
+{%- for f in site.data.familles %}
+{%- assign liste = site.fiches | where: "famille", f.id %}
+<section class="famille" id="{{ f.id }}">
+  <div class="famille-tete">{% include signes/{{ f.id }}.svg %}<div><h2>{{ f.nom }}</h2><p>{{ f.phrase }}</p></div></div>
+  <ul class="fiches">
+  {%- for p in liste %}
+    <li data-t="{{ p.title | append: ' ' | append: p.phrase | append: ' ' | append: p.mots | append: ' ' | append: f.nom | escape }}"><a href="{{ p.url | relative_url }}"><h3>{{ p.title }}</h3><p>{{ p.phrase }}</p></a></li>
+  {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}
+<script src="{{ '/assets/atlas.js' | relative_url }}" defer></script>

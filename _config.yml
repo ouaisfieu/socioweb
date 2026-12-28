@@ -1,0 +1,33 @@
+title: L’humain numérique
+description: "Un atlas des communautés d’internautes : qui sont ces gens, ce qu’ils font ensemble, ce que cela leur apporte et ce que cela leur coûte."
+lang: fr
+url: "https://ouaisfieu.github.io"
+baseurl: "/socioweb"
+timezone: Europe/Brussels
+theme: null
+markdown: kramdown
+kramdown:
+  smart_quotes: rsquo,rsquo,ldquo,rdquo
+  toc_levels: 2..3
+collections:
+  fiches:
+    output: true
+    permalink: /atlas/:name/
+  recits:
+    output: true
+    permalink: /recits/:name/
+  comprendre:
+    output: true
+    permalink: /comprendre/:name/
+defaults:
+  - scope: { path: "", type: fiches }
+    values: { layout: fiche }
+  - scope: { path: "", type: recits }
+    values: { layout: recit }
+  - scope: { path: "", type: comprendre }
+    values: { layout: theme }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+plugins:
+  - jekyll-sitemap
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, outils]

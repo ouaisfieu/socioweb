@@ -1,0 +1,69 @@
+---
+layout: default
+title: L’humain numérique
+classe: accueil
+---
+<section class="ouverture">
+  <div class="ouverture-texte">
+    <h1>Il y a quelqu’un ?</h1>
+    <p class="chapo">Oui. Des malades qui se rassurent la nuit, une trentaine de personnes qui font vivre une encyclopédie en wallon, des modérateurs que personne ne paie. Voici un atlas des communautés d’internautes, et des gens qui les tiennent debout.</p>
+    <p class="actions"><a class="bouton" href="{{ '/atlas/' | relative_url }}">Ouvrir l’atlas</a> <a href="{{ '/recits/' | relative_url }}">Commencer par un récit</a></p>
+  </div>
+  <figure class="foule">
+    <p class="foule-titre">Prenez 100 membres d’un groupe d’entraide</p>
+    <div class="gens" aria-hidden="true">{% for i in (1..100) %}<i{% if i == 43 %} class="un"{% else %}{% assign m = i | modulo: 11 %}{% if m == 5 %} class="neuf"{% endif %}{% endif %}></i>{% endfor %}</div>
+    <p class="foule-titre">Voici qui écrit les messages</p>
+    <div class="parts" aria-hidden="true"><b style="flex:75"></b><b style="flex:24"></b><b style="flex:1.3"></b></div>
+    <figcaption>
+      <ul class="legende">
+        <li><i class="un"></i><strong>1 personne</strong> écrit 75&nbsp;% des messages</li>
+        <li><i class="neuf"></i><strong>9 personnes</strong> en écrivent 24&nbsp;%</li>
+        <li><i></i><strong>90 personnes</strong> en écrivent 1&nbsp;%. <a href="{{ '/comprendre/lire-en-silence/' | relative_url }}">Elles sont là aussi</a></li>
+      </ul>
+      <p class="note">Moyenne de quatre réseaux de santé en ligne, 63&#8239;990 membres. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3939180/">van&nbsp;Mierlo, 2014</a></p>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="bloc">
+  <h2>Quatre histoires pour entrer</h2>
+  <ol class="recits">
+  {%- assign recits = site.recits | sort: "ordre" %}
+  {%- for r in recits %}
+    <li><a href="{{ r.url | relative_url }}"><h3>{{ r.title }}</h3><p>{{ r.phrase }}</p></a></li>
+  {%- endfor %}
+  </ol>
+</section>
+
+<section class="bloc">
+  <h2>Que vient-on chercher en ligne ?</h2>
+  <p class="intro">L’atlas range {{ site.fiches | size }} communautés selon ce que les gens viennent y trouver.</p>
+  <div class="index-forum">
+  {%- for f in site.data.familles %}
+    {%- assign liste = site.fiches | where: "famille", f.id %}
+    <div class="rang">
+      {% include signes/{{ f.id }}.svg %}
+      <div><h3><a href="{{ '/atlas/' | relative_url }}#{{ f.id }}">{{ f.nom }}</a></h3><p>{{ f.phrase }}</p></div>
+      <ul>{% for p in liste %}<li><a href="{{ p.url | relative_url }}">{{ p.court | default: p.title }}</a></li>{% endfor %}</ul>
+    </div>
+  {%- endfor %}
+  </div>
+</section>
+
+<section class="bloc deux">
+  <div>
+    <h2>Les questions qui traversent tout</h2>
+    <ul class="questions">
+    {%- assign themes = site.comprendre | sort: "ordre" %}
+    {%- for c in themes %}
+      <li><a href="{{ c.url | relative_url }}">{{ c.title }}</a></li>
+    {%- endfor %}
+    </ul>
+  </div>
+  <div class="absents">
+    <h2>Et ceux qui ne sont pas là</h2>
+    <p class="gros">81&nbsp;%</p>
+    <p>des Belges de 75 à 89 ans sont en situation de vulnérabilité numérique. Chez les 16-74 ans, c’est 39&nbsp;%.</p>
+    <p><a href="{{ '/en-ligne/' | relative_url }}">Qui est en ligne, et qui ne l’est pas</a></p>
+  </div>
+</section>

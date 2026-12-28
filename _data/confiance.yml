@@ -1,0 +1,3 @@
+etabli: { nom: "Établi", sens: "Source d’origine lue, méthode claire" }
+probable: { nom: "Probable", sens: "Source secondaire ou étude limitée" }
+conteste: { nom: "Contesté", sens: "Les sources se contredisent ou l’une des parties conteste" }

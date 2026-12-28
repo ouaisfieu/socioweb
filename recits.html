@@ -1,0 +1,16 @@
+---
+layout: default
+title: Récits
+permalink: /recits/
+resume: "Des histoires vraies, courtes et sourcées. Chacune mène à une question plus large."
+---
+<header class="fiche-tete">
+  <h1>Récits</h1>
+  <p class="chapo">Des histoires vraies, courtes et sourcées. Chacune mène à une question plus large.</p>
+</header>
+<ol class="liste-longue">
+{%- assign liste = site.recits | sort: "ordre" %}
+{%- for r in liste %}
+  <li><a href="{{ r.url | relative_url }}"><h2>{{ r.title }}</h2><p>{{ r.phrase }}</p></a></li>
+{%- endfor %}
+</ol>

@@ -1,0 +1,16 @@
+---
+layout: default
+title: Comprendre
+permalink: /comprendre/
+resume: "Ce que toutes ces communautés ont en commun, une question à la fois."
+---
+<header class="fiche-tete">
+  <h1>Comprendre</h1>
+  <p class="chapo">Ce que toutes ces communautés ont en commun, une question à la fois.</p>
+</header>
+<ol class="liste-longue">
+{%- assign liste = site.comprendre | sort: "ordre" %}
+{%- for r in liste %}
+  <li><a href="{{ r.url | relative_url }}"><h2>{{ r.title }}</h2><p>{{ r.phrase }}</p></a></li>
+{%- endfor %}
+</ol>
