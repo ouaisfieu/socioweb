@@ -1,7 +1,7 @@
 ---
 title: "Dix-sept jours sans histoires"
 ordre: 5
-phrase: "En novembre 2026, la plus grande bibliothèque de fans s’éteint. Faut-il sauver les textes, ou respecter ceux qui les ont écrits ?"
+phrase: "Fin octobre 2026, une immense bibliothèque de fans s’éteint. Faut-il sauver les textes, ou respecter ceux qui les ont écrits ?"
 voisins: [fanfiction, naitre-migrer-mourir, le-travail-invisible, skyblog-s-est-eteint]
 reperes:
   - { chiffre: "29 octobre", texte: "2026 : le site est mis hors ligne. Il revient le 15 novembre, avec des fonctions en moins.", source: "Dexerto", url: "https://www.dexerto.com/entertainment/ao3-returns-after-17-days-offline-following-security-incident-3428313/", confiance: probable }
